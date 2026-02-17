@@ -1,7 +1,6 @@
 //Función fisher-yates 
 export function mezclar(lista) {
     let listaMezclada = [];
-    // Copiamos la lista original para no modificarla
     let listaOriginal = lista.slice();
 
     while (listaOriginal.length > 0) {
